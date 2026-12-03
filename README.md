@@ -10,7 +10,7 @@ uv venv --python 3.11 .venv
 uv pip install --python .\.venv\Scripts\python.exe -r requirements.txt
 .\.venv\Scripts\python.exe -m scripts.generate_dataset
 .\.venv\Scripts\python.exe -m scripts.train_model
-.\.venv\Scripts\python.exe -m pytest -v
+uv run pytest -v
 .\.venv\Scripts\python.exe -m uvicorn app.main:app --port 8000
 ```
 
